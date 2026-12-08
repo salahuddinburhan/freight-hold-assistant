@@ -1,0 +1,2 @@
+# Batch files need Windows line endings, however the repository is cloned.
+*.bat text eol=crlf

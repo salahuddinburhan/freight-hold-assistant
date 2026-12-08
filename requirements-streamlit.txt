@@ -1,0 +1,2 @@
+# Optional Streamlit frontend (streamlit_app.py). Not needed for the CLI or the staff web app.
+streamlit==1.68.0

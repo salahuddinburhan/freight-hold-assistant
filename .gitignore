@@ -1,0 +1,67 @@
+# Python and tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store
+.claude/
+
+# Secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+*.key
+
+# Legacy system and course-provided material (not ours to publish)
+freight-forwarder-image.tar
+docker-compose.yml
+system_start.bat
+assignment/
+
+# Project data and anything derived from it (personal data)
+exports/
+company_files/
+data/
+index/
+vault/
+logs/raw/
+*.db
+*.db-*
+*.sqlite
+*.eml
+*.pdf
+*.xlsx
+*.csv
+
+# Held-out sets: contain Telegram chat ids and message texts derived from company data
+tests/phase8_holdout.json
+tests/phase8_holdout_v2.json
+tests/phase8_adjudication.json
+
+# Name-based submission file is handed in separately
+*_capstone2.txt
+
+# Kept locally, not part of the submission
+/implementation/
+/plan/
+/demo_video/
+/AGENTS.md
+/CLAUDE.md
+/CLAUDE-jimat.md
+/Salahuddin_Capstone2.txt
+
+# Only the masked run log is published from logs/
+/logs/*
+!/logs/masked_run_log.md
+
+# Recordings and archives
+*.mp4
+*.mov
+*.tar
+
+# Tests and checks that use course shipment references (run locally against the imported data)
+/tests/test_phase5.py
+/tests/test_phase6.py
+/tests/test_phase7.py
+/tests/live_phase7.py
+/tests/heldout_phase3.py

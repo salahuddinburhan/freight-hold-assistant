@@ -1,0 +1,8 @@
+python-dotenv>=1.0
+pytest>=8
+openpyxl>=3.1
+pymupdf>=1.24
+# Local OCR for scanned PDFs needs the tesseract binary (not a pip package):
+#   macOS: brew install tesseract    Debian/Ubuntu: apt-get install tesseract-ocr
+# Optional, Phase 3 model summary only (SUMMARY_MODEL_ENABLED=1); everything else works without it:
+#   pip install anthropic

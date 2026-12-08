@@ -1,0 +1,25 @@
+# Theme and server settings for the optional Streamlit frontend (streamlit_app.py).
+[theme]
+base = "light"
+primaryColor = "#0F766E"              # teal: primary actions
+backgroundColor = "#FBF8F3"           # warm white
+secondaryBackgroundColor = "#F1ECE3"
+textColor = "#1C2433"
+font = "sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#0B1F3A"           # navy
+secondaryBackgroundColor = "#14305A"
+textColor = "#F4F6FA"
+primaryColor = "#14B8A6"
+
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+
+[browser]
+gatherUsageStats = false              # no telemetry from a tool that shows customer tickets
+
+[client]
+toolbarMode = "viewer"                # hide the developer "Deploy" menu
